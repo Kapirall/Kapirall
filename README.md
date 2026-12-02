@@ -1,5 +1,10 @@
-**Hi👋**
+# Hello, I'm Matty
+<a href="https://www.linkedin.com/in/mateusz-d-18a300439/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-My name is Mateusz and I'm a Cyber Security student that is currently studying Cyber Security at Leeds Beckett University. My interest was born towards computers as a small child that was curious to mess about with wires and components and play lots and lots of games. Which then developed to a passion and very likely a profession in not that distant future.
+## [Brief Introduction]
 
-I like sports especially gym and it's one of my other hobbies which I do outside of University to keep me stay fit. I used to make games as a part of my a-levels at college and I really enjoyed playing around with blueprints in Unreal Engine 5. Similarly, I like to mess around with electronics and try fixing it whenever I can so any form of soldering and trying to find the fault with the devices makes it exciting for me.
+I am a student with profound interest in technology and electronics where I study Cyber Security at Leeds Beckett University and solve complex problems.
+
+## Objective
+
+My journey in studying computer science and IT has led me to develop a passion for cyber security, I'm eager to learn and develop my skills in this field. I will be documenting my journey by documenting my projects. In future I'm aiming to become a Security Analyst
